@@ -3,10 +3,10 @@ import HomeView from '@/components/views/HomeView';
 
 export const metadata: Metadata = {
   title: {
-    absolute: 'Rubbas Yar Khan | Creative Developer & UI/UX Designer',
+    absolute: 'Rubbas Yar Khan | Creative Next.js Developer & UI/UX Designer',
   },
   description:
-    'Portfolio of Rubbas Yar Khan (RUBBAS .YK) — Creative Developer & UI/UX Designer crafting bespoke digital experiences, web animations, and design systems.',
+    'Rubbas Yar Khan (RUBBAS .YK) is a Creative Next.js Developer & UI/UX Designer in Karachi, Pakistan working with startups and brands worldwide. High-performance websites, GSAP animations, and complete digital product design.',
   alternates: {
     canonical: '/',
   },

@@ -59,7 +59,7 @@ export default function Footer() {
       });
 
       if (!isContactPage) {
-        const ctaHeadings = footer.querySelectorAll('.cta-area h1');
+        const ctaHeadings = footer.querySelectorAll('.cta-area .cta-line');
         if (ctaHeadings.length) {
           footerTl.from(ctaHeadings, {
             y: 80,
@@ -119,19 +119,19 @@ export default function Footer() {
       {!isContactPage && (
         <div className="cta-area flex flex-col items-end text-right">
           <div className="overflow-hidden">
-            <h1 className="text-[clamp(2.5rem,7.5vw,5.5rem)] font-extrabold tracking-tight leading-[0.9] font-machina uppercase text-white">
+            <p className="cta-line text-[clamp(2.5rem,7.5vw,5.5rem)] font-extrabold tracking-tight leading-[0.9] font-machina uppercase text-white">
               LET’S
-            </h1>
+            </p>
           </div>
           <div className="overflow-hidden">
-            <h1 className="text-[clamp(2.5rem,7.5vw,5.5rem)] font-extrabold tracking-tight leading-[0.9] font-machina uppercase text-white">
+            <p className="cta-line text-[clamp(2.5rem,7.5vw,5.5rem)] font-extrabold tracking-tight leading-[0.9] font-machina uppercase text-white">
               BUILD
-            </h1>
+            </p>
           </div>
           <div className="overflow-hidden">
-            <h1 className="text-[clamp(2.5rem,7.5vw,5.5rem)] font-extrabold tracking-tight leading-[0.9] font-machina uppercase text-white opacity-60">
+            <p className="cta-line text-[clamp(2.5rem,7.5vw,5.5rem)] font-extrabold tracking-tight leading-[0.9] font-machina uppercase text-white opacity-60">
               SOMETHING
-            </h1>
+            </p>
           </div>
 
           <div className="flex justify-end mt-4 sm:mt-6">
@@ -156,7 +156,7 @@ export default function Footer() {
       )}
 
       {/* Info Grid */}
-      <div className="footer-grid grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 md:gap-12 pt-8 border-t border-white/10 font-satoshi">
+      <div className="footer-grid grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-8 md:gap-10 pt-8 border-t border-white/10 font-satoshi">
         {/* Col 1: Tagline & Video Preview */}
         <div className="info-block">
           <p className="text-sm sm:text-base font-medium leading-relaxed opacity-80 max-w-xs">
@@ -173,6 +173,31 @@ export default function Footer() {
               className="w-full h-full object-cover opacity-70 hover:opacity-100 transition-opacity duration-500"
             />
           </div>
+        </div>
+
+        {/* Col 2: Site Navigation (Crawlable Internal Links) */}
+        <div className="info-block">
+          <h4 className="text-[11px] uppercase tracking-[0.4em] opacity-40 mb-4 sm:mb-6 font-semibold font-mono">
+            Explore
+          </h4>
+          <ul className="space-y-3">
+            {[
+              { label: 'Selected Work', href: '/work' },
+              { label: 'Services', href: '/services' },
+              { label: 'Insights & Blog', href: '/insights' },
+              { label: 'About Me', href: '/about' },
+              { label: 'Contact', href: '/contact' },
+            ].map((item) => (
+              <li key={item.href}>
+                <TransitionLink
+                  href={item.href}
+                  className="text-xs uppercase tracking-widest opacity-60 hover:opacity-100 hover:text-[#F5B942] transition"
+                >
+                  {item.label}
+                </TransitionLink>
+              </li>
+            ))}
+          </ul>
         </div>
 
         {/* Col 2: Social Links */}

@@ -180,13 +180,16 @@ export default function HomeView() {
                   Rubbas
                   <br />
                   Y.khan
+                  <span className="sr-only">
+                    {' '}— Creative Developer, Next.js Engineer &amp; UI/UX Designer in Karachi, Pakistan
+                  </span>
                 </h1>
               </div>
 
               <div className="mt-2 md:mt-0 max-w-xs sm:max-w-sm text-base sm:text-lg text-left md:text-right font-sans">
-                <h3 className="font-bold uppercase mb-2 tracking-wider text-white text-sm sm:text-base">
+                <h2 className="font-bold uppercase mb-2 tracking-wider text-white text-sm sm:text-base">
                   Creative UI/UX Designer &amp; Developer
-                </h3>
+                </h2>
                 <p className="leading-relaxed opacity-90 text-xs sm:text-sm">
                   I Design. I Build. I{' '}
                   <span className="italic font-bold text-[#F5B942]">
@@ -204,16 +207,16 @@ export default function HomeView() {
           >
             {/* Floating Headline */}
             <div className="heading text-center absolute bottom-7 sm:bottom-9 md:bottom-12 left-1/2 -translate-x-1/2 z-[2] w-full px-4 pointer-events-none">
-              <h1 className="text-xl sm:text-2xl md:text-3xl lg:text-[2.25rem] font-semibold tracking-tight text-white font-sans">
+              <p className="text-xl sm:text-2xl md:text-3xl lg:text-[2.25rem] font-semibold tracking-tight text-white font-sans">
                 I make pixels{' '}
                 <span className="text-2xl sm:text-3xl md:text-4xl lg:text-[2.75rem] font-bold inline-block ml-1 text-[#F5B942] font-script">
                   behave
                 </span>
                 <span className="text-[#F5B942]">.</span>
-              </h1>
-              <h2 className="text-xs sm:text-sm md:text-base font-normal tracking-wide mt-1.5 sm:mt-2 text-[#D4D4D8] font-sans">
+              </p>
+              <p className="text-xs sm:text-sm md:text-base font-normal tracking-wide mt-1.5 sm:mt-2 text-[#D4D4D8] font-sans">
                 Design-first mindset, developer-level execution.
-              </h2>
+              </p>
             </div>
 
             {/* Marquee Rows Container (Positioned in top-middle) */}

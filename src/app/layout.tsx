@@ -40,25 +40,25 @@ const siteUrl = 'https://rubbasyarkhan.netlify.app';
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
-    default: 'Rubbas Yar Khan | Creative Developer & UI/UX Designer',
+    default: 'Rubbas Yar Khan | Creative Next.js Developer & UI/UX Designer',
     template: '%s | Rubbas Yar Khan',
   },
   description:
-    'Portfolio of Rubbas Yar Khan (RUBBAS .YK) — Creative Developer & UI/UX Designer crafting bespoke digital experiences, web animations, and design systems.',
+    'Hire Rubbas Yar Khan (RUBBAS .YK) — Creative Next.js Developer & UI/UX Designer based in Karachi, Pakistan, working worldwide. Bespoke web applications, 60fps GSAP animations, React Native apps, and high-converting design systems.',
   keywords: [
     'Rubbas Yar Khan',
     'RUBBAS .YK',
     'Creative Developer',
-    'UI/UX Designer',
-    'Frontend Developer',
-    'Web Animation',
-    'GSAP ScrollTrigger',
-    'Next.js Portfolio',
-    'Interactive 3D Web',
-    'Product Designer',
-    'Full-Stack Developer',
+    'Next.js Developer Karachi',
+    'UI/UX Designer Pakistan',
+    'Freelance Next.js Developer',
+    'GSAP Animation Developer',
+    'Frontend Engineer',
+    'React Native UI/UX Designer',
+    'Full-Stack Web Developer',
     'Bespoke Web Design',
-    'Editorial Web Design',
+    'Startup Product Designer',
+    'Interactive Web Experiences',
   ],
   authors: [{ name: 'Rubbas Yar Khan', url: siteUrl }],
   creator: 'Rubbas Yar Khan',
@@ -130,13 +130,21 @@ export default function RootLayout({
     alternateName: 'RUBBAS .YK',
     url: siteUrl,
     image: `${siteUrl}/assets/images/herobg1.png`,
+    email: 'mailto:rubbasyarkhan007@gmail.com',
+    telephone: '+92-371-029-0861',
     jobTitle: 'Creative Developer & UI/UX Designer',
     description:
-      'Creative Developer and UI/UX Designer specializing in bespoke web experiences, interactive GSAP animations, and scalable digital interfaces.',
+      'Creative Developer and UI/UX Designer based in Karachi, Pakistan, serving clients worldwide with Next.js web applications, interactive GSAP animations, and scalable design systems.',
+    address: {
+      '@type': 'PostalAddress',
+      addressLocality: 'Karachi',
+      addressRegion: 'Sindh',
+      addressCountry: 'PK',
+    },
     sameAs: [
       'https://github.com/rubbasyarkhan',
       'https://www.linkedin.com/in/rubbas-yar-khan',
-      'https://www.instagram.com/rubbas_yar_khan',
+      'https://www.instagram.com/design_code_journey/',
       'https://dribbble.com/rubbas',
       'https://pinterest.com/rubbasyarkhan',
     ],
@@ -144,12 +152,62 @@ export default function RootLayout({
       'UI/UX Design',
       'Frontend Development',
       'Next.js',
+      'React',
+      'React Native',
       'TypeScript',
       'Tailwind CSS',
       'GSAP Motion',
       'Interactive Web Design',
       'Three.js',
+      'WordPress Custom Themes',
+      'Technical SEO',
     ],
+  };
+
+  const jsonLdService = {
+    '@context': 'https://schema.org',
+    '@type': 'ProfessionalService',
+    name: 'Rubbas Yar Khan — Creative Web Development & UI/UX Design',
+    url: `${siteUrl}/services`,
+    image: `${siteUrl}/assets/images/og-card.png`,
+    telephone: '+92-371-029-0861',
+    email: 'rubbasyarkhan007@gmail.com',
+    address: {
+      '@type': 'PostalAddress',
+      addressLocality: 'Karachi',
+      addressRegion: 'Sindh',
+      addressCountry: 'PK',
+    },
+    areaServed: [
+      { '@type': 'City', name: 'Karachi' },
+      { '@type': 'Country', name: 'Pakistan' },
+      { '@type': 'Place', name: 'Worldwide' },
+    ],
+    founder: {
+      '@type': 'Person',
+      name: 'Rubbas Yar Khan',
+    },
+    review: [
+      {
+        '@type': 'Review',
+        author: { '@type': 'Person', name: 'Adnan Taal' },
+        reviewRating: { '@type': 'Rating', ratingValue: '5', bestRating: '5' },
+        reviewBody:
+          'You did an amazing job bringing the whole concept and vision of K-Town Cypher to life. Genuinely satisfied with the final result and your effort and creativity throughout.',
+      },
+      {
+        '@type': 'Review',
+        author: { '@type': 'Person', name: 'Faiq Aziz' },
+        reviewRating: { '@type': 'Rating', ratingValue: '5', bestRating: '5' },
+        reviewBody:
+          'Fast, raw, and energetic without losing any photo quality. Rubbas understood the vision from day one and put genuine craft into every single detail.',
+      },
+    ],
+    aggregateRating: {
+      '@type': 'AggregateRating',
+      ratingValue: '5.0',
+      reviewCount: '2',
+    },
   };
 
   const jsonLdWebSite = {
@@ -158,7 +216,7 @@ export default function RootLayout({
     name: 'Rubbas Yar Khan Portfolio',
     url: siteUrl,
     description:
-      'Official portfolio of Rubbas Yar Khan — Creative Developer & UI/UX Designer.',
+      'Official portfolio of Rubbas Yar Khan — Creative Next.js Developer & UI/UX Designer based in Karachi, Pakistan, working worldwide.',
     author: {
       '@type': 'Person',
       name: 'Rubbas Yar Khan',
@@ -187,6 +245,10 @@ export default function RootLayout({
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdPerson) }}
+        />
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdService) }}
         />
         <script
           type="application/ld+json"

@@ -99,6 +99,16 @@ export default async function ProjectDetailPage({ params }: PageProps) {
     keywords: [...project.labels, ...project.technologies].join(', '),
   };
 
+  const jsonLdBreadcrumb = {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Home', item: siteUrl },
+      { '@type': 'ListItem', position: 2, name: 'Work', item: `${siteUrl}/work` },
+      { '@type': 'ListItem', position: 3, name: project.title, item: pageUrl },
+    ],
+  };
+
   // Find next and previous projects
   const currentIndex = projects.findIndex((p) => p.slug === project.slug);
   const nextProject =
@@ -115,6 +125,10 @@ export default async function ProjectDetailPage({ params }: PageProps) {
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdCreativeWork) }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdBreadcrumb) }}
       />
       <div className="w-full bg-[#F1EFEB] text-[#0B0D10] font-sans transition-colors duration-500">
         {/* ---------------------------------------------------- */}

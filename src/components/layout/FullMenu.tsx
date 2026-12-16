@@ -21,6 +21,8 @@ interface FullMenuProps {
 const MENU_LINKS = [
   { label: 'HOME', href: '/' },
   { label: 'WORK', href: '/work' },
+  { label: 'SERVICES', href: '/services' },
+  { label: 'INSIGHTS', href: '/insights' },
   { label: 'ABOUT ME', href: '/about' },
   { label: 'CONTACT', href: '/contact' },
 ];
@@ -148,12 +150,15 @@ export default function FullMenu({ isOpen, onClose }: FullMenuProps) {
         <ul className="space-y-4 sm:space-y-6">
           {MENU_LINKS.map((item) => (
             <li key={item.label} className="overflow-hidden">
-              <button
-                type="button"
-                onClick={() => handleLinkClick(item.href)}
+              <a
+                href={item.href}
+                onClick={(e) => {
+                  e.preventDefault();
+                  handleLinkClick(item.href);
+                }}
                 className="full-menu-link gsap-btn nav-link group inline-block relative overflow-hidden text-left bg-transparent border-0 p-0 cursor-pointer"
               >
-                <div className="masker relative h-[1.1em] overflow-hidden text-[clamp(2.5rem,7vw,5.5rem)] font-black tracking-tighter leading-none font-machina">
+                <div className="masker relative h-[1.1em] overflow-hidden text-[clamp(2.2rem,6vw,4.8rem)] font-black tracking-tighter leading-none font-machina">
                   <span className="btn-text block text-white transition-transform duration-300 group-hover:-translate-y-full">
                     {item.label}
                   </span>
@@ -161,7 +166,7 @@ export default function FullMenu({ isOpen, onClose }: FullMenuProps) {
                     {item.label}
                   </span>
                 </div>
-              </button>
+              </a>
             </li>
           ))}
         </ul>
