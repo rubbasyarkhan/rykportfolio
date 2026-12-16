@@ -4,31 +4,31 @@ import ServicesView, { type ServiceItem, type FaqItem } from '@/components/views
 const siteUrl = 'https://rubbasyarkhan.netlify.app';
 
 export const metadata: Metadata = {
-  title: 'Web Development, Next.js and Product Design Services',
+  title: 'Custom AI Software, Web Development and Product Design Services',
   description:
-    'Hire Rubbas Yar Khan for custom Next.js web development, interactive GSAP animations, product design, and React Native apps. Based in Karachi, Pakistan and partnering with startups worldwide.',
+    'I do not just build websites or generic software. Hire Rubbas Yar Khan to architect custom AI software, workflow automation, Next.js platforms, and complete digital product solutions. Based in Karachi, Pakistan and working worldwide.',
   alternates: {
     canonical: '/services',
   },
   openGraph: {
-    title: 'Web Development, Next.js and Product Design Services | Rubbas Yar Khan',
+    title: 'Custom AI Software, Web Development and Product Design | Rubbas Yar Khan',
     description:
-      'Complete digital product solutions: Next.js web engineering, design systems, 60fps GSAP animations, and mobile interfaces for global and Pakistan clients.',
+      'Problem-first custom AI software, automated business workflows, Next.js web engineering, and product design for startups and businesses worldwide.',
     url: `${siteUrl}/services`,
     images: [
       {
         url: '/assets/images/og-card.png',
         width: 1200,
         height: 630,
-        alt: 'Web Development and Product Design Services by Rubbas Yar Khan',
+        alt: 'Custom AI Software and Product Engineering Services by Rubbas Yar Khan',
       },
     ],
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Web Development, Next.js and Product Design Services | Rubbas Yar Khan',
+    title: 'Custom AI Software, Web Development and Product Design | Rubbas Yar Khan',
     description:
-      'Custom Next.js engineering, design systems, and high-converting interactive websites.',
+      'Custom AI software, business automation, Next.js engineering, and complete digital product solutions.',
     images: ['/assets/images/og-card.png'],
   },
 };
@@ -36,6 +36,19 @@ export const metadata: Metadata = {
 const SERVICES: ServiceItem[] = [
   {
     number: '01',
+    title: 'Custom AI Software and Automation',
+    summary:
+      'Purpose-built AI applications, internal tools, and intelligent workflows engineered to solve concrete operational bottlenecks. Built around your real data and business rules instead of generic wrappers.',
+    deliverables: [
+      'Custom AI agents, copilots, and document intelligence pipelines',
+      'End-to-end workflow automation connecting CRMs, databases, and APIs',
+      'Private knowledge bases and RAG search over company documents',
+      'Production-ready web dashboards with auth, analytics, and guardrails',
+    ],
+    metric: 'Built for measurable time and cost savings',
+  },
+  {
+    number: '02',
     title: 'Next.js and React Web Engineering',
     summary:
       'Production-grade web applications and marketing platforms built with Next.js App Router, TypeScript, and Tailwind CSS. Engineered for Core Web Vitals, instant transitions, and strong search visibility.',
@@ -48,7 +61,7 @@ const SERVICES: ServiceItem[] = [
     metric: 'Typical timeline: 2 to 6 weeks',
   },
   {
-    number: '02',
+    number: '03',
     title: 'Product Design and Design Systems',
     summary:
       'Conversion-focused interface design from wireframes to interactive Figma prototypes. Built to remove user friction and give your team a clean, reusable component library.',
@@ -61,7 +74,7 @@ const SERVICES: ServiceItem[] = [
     metric: 'Typical timeline: 1 to 4 weeks',
   },
   {
-    number: '03',
+    number: '04',
     title: 'Interactive Motion and GSAP Animations',
     summary:
       'Tactile 60fps web motion powered by GSAP ScrollTrigger, Lenis smooth scroll, and custom shaders that make your brand feel unmistakable without sacrificing mobile speed.',
@@ -74,7 +87,7 @@ const SERVICES: ServiceItem[] = [
     metric: 'Locked to 60fps GPU transforms',
   },
   {
-    number: '04',
+    number: '05',
     title: 'Custom WordPress and Brand Platforms',
     summary:
       'Fast, bespoke WordPress platforms and creative agency portfolios tailored for media studios, community hubs, and growing businesses that need effortless publishing.',
@@ -90,29 +103,29 @@ const SERVICES: ServiceItem[] = [
 
 const FAQS: FaqItem[] = [
   {
+    question: 'What kind of custom AI software do you build?',
+    answer:
+      'I build practical AI systems that remove manual work and unlock faster decisions. That includes custom internal copilots, automated lead and document processing, private knowledge search over your files, and full-stack AI SaaS products tailored to your exact workflow.',
+  },
+  {
     question: 'Do you work with clients outside Pakistan?',
     answer:
       'Yes. I am based in Karachi, Pakistan and collaborate remotely with startups, founders, and creative agencies across the US, UK, Europe, the UAE, and worldwide with clear async updates and overlapping call hours.',
   },
   {
-    question: 'What is your typical timeline for a custom website or web app?',
+    question: 'What is your typical timeline for a custom AI tool or web platform?',
     answer:
-      'A bespoke marketing site or portfolio platform typically takes 2 to 4 weeks from design to deployment. Full-stack Next.js web applications or multi-screen mobile product systems usually range from 4 to 8 weeks depending on scope.',
+      'A bespoke marketing site or focused AI workflow MVP typically takes 2 to 4 weeks from architecture to deployment. Full-stack Next.js platforms, custom AI SaaS products, or multi-screen mobile systems usually range from 4 to 8 weeks depending on scope.',
   },
   {
-    question: 'Can you handle both product design and full-stack development?',
+    question: 'Can you handle strategy, product design, and full-stack engineering?',
     answer:
-      'Yes. That is the core advantage of working together. Instead of handoff friction between a separate designer and developer, I design the complete solution in Figma and engineer the production code myself.',
+      'Yes. I solve the complete problem instead of handing you isolated mockups or raw code. I map the business bottleneck, design the interface in Figma, and engineer the production AI, frontend, and backend system myself.',
   },
   {
-    question: 'How do you make sure my website ranks on Google?',
+    question: 'How can we start solving my problem right now?',
     answer:
-      'Every build includes semantic HTML hierarchy, server-side rendering, clean URL structure, OpenGraph metadata, JSON-LD structured data, XML sitemaps, optimized Next.js images, and fast mobile Core Web Vitals.',
-  },
-  {
-    question: 'How can we start a project right now?',
-    answer:
-      'Skip contact forms and multi-day waits. Reach out directly on WhatsApp at (+92) 371-029-0861 or email rubbasyarkhan007@gmail.com with a short note about what you are building.',
+      'Skip contact forms and multi-day waits. Reach out directly on WhatsApp at (+92) 371-029-0861 or email rubbasyarkhan007@gmail.com with a short note about the problem you want to solve.',
   },
 ];
 
@@ -129,7 +142,7 @@ export default function ServicesPage() {
   const jsonLdOfferCatalog = {
     '@context': 'https://schema.org',
     '@type': 'Service',
-    name: 'Creative Web Development and Product Design Services',
+    name: 'Custom AI Software, Web Development and Product Design Services',
     provider: {
       '@type': 'Person',
       name: 'Rubbas Yar Khan',
@@ -138,7 +151,7 @@ export default function ServicesPage() {
     areaServed: ['Karachi', 'Pakistan', 'Worldwide'],
     hasOfferCatalog: {
       '@type': 'OfferCatalog',
-      name: 'Digital Product Services',
+      name: 'Custom AI Software and Digital Product Services',
       itemListElement: SERVICES.map((service) => ({
         '@type': 'Offer',
         itemOffered: {

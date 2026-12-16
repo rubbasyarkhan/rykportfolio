@@ -44,10 +44,12 @@ export const metadata: Metadata = {
     template: '%s | Rubbas Yar Khan',
   },
   description:
-    'Hire Rubbas Yar Khan (RUBBAS .YK) — Creative Next.js Developer & UI/UX Designer based in Karachi, Pakistan, working worldwide. Bespoke web applications, 60fps GSAP animations, React Native apps, and high-converting design systems.',
+    'Hire Rubbas Yar Khan (RUBBAS .YK) for custom AI software, automated workflows, Next.js web applications, and product design. Based in Karachi, Pakistan and solving real business problems worldwide.',
   keywords: [
     'Rubbas Yar Khan',
     'RUBBAS .YK',
+    'Custom AI Software Developer',
+    'AI Workflow Automation',
     'Creative Developer',
     'Next.js Developer Karachi',
     'UI/UX Designer Pakistan',
@@ -58,7 +60,6 @@ export const metadata: Metadata = {
     'Full-Stack Web Developer',
     'Bespoke Web Design',
     'Startup Product Designer',
-    'Interactive Web Experiences',
   ],
   authors: [{ name: 'Rubbas Yar Khan', url: siteUrl }],
   creator: 'Rubbas Yar Khan',
@@ -149,6 +150,9 @@ export default function RootLayout({
       'https://pinterest.com/rubbasyarkhan',
     ],
     knowsAbout: [
+      'Custom AI Software',
+      'AI Workflow Automation',
+      'LLM Integration',
       'UI/UX Design',
       'Frontend Development',
       'Next.js',

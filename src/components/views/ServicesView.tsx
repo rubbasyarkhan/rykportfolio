@@ -113,14 +113,15 @@ export default function ServicesView({ services, faqs }: ServicesViewProps) {
 
           <div className="max-w-7xl mx-auto w-full relative z-10">
             <h1 className="text-[clamp(3rem,8vw,7.2rem)] font-black tracking-tighter leading-[0.88] uppercase text-white mb-8 font-machina">
-              Complete Digital
+              I Solve Problems
               <br />
-              Product <span className="text-[#F5B942]">Solutions</span>
+              Not Just <span className="text-[#F5B942]">Websites</span>
             </h1>
 
             <p className="text-xl sm:text-2xl md:text-[1.65rem] text-zinc-300 leading-relaxed max-w-3xl font-normal">
-              I do not only build software. I design and engineer the complete solution to your
-              problem. Based in Karachi, Pakistan and partnering with founders and teams worldwide.
+              I do not just make websites or generic software. I design and engineer custom AI
+              software, automated business workflows, and complete digital products built around
+              your exact problem.
             </p>
 
             <div className="mt-12 flex flex-wrap items-center gap-5">
@@ -164,27 +165,27 @@ export default function ServicesView({ services, faqs }: ServicesViewProps) {
 
           <div className="max-w-7xl mx-auto w-full relative z-10 mt-20 pt-10 border-t border-white/15 grid grid-cols-1 md:grid-cols-3 gap-8">
             <div>
+              <p className="text-2xl sm:text-3xl font-black text-[#F5B942] font-machina">
+                Custom AI Software
+              </p>
+              <p className="text-base text-zinc-400 mt-2 leading-relaxed">
+                AI agents, document pipelines, and workflow automation engineered for real ROI.
+              </p>
+            </div>
+            <div>
               <p className="text-2xl sm:text-3xl font-black text-white font-machina">
                 Design to Production
               </p>
               <p className="text-base text-zinc-400 mt-2 leading-relaxed">
-                One senior owner from Figma architecture to live deployment.
-              </p>
-            </div>
-            <div>
-              <p className="text-2xl sm:text-3xl font-black text-[#F5B942] font-machina">
-                60fps Motion and SEO
-              </p>
-              <p className="text-base text-zinc-400 mt-2 leading-relaxed">
-                Fluid GSAP motion paired with fast Core Web Vitals and clean search indexing.
+                One senior owner from problem discovery and Figma to live Next.js deployment.
               </p>
             </div>
             <div>
               <p className="text-2xl sm:text-3xl font-black text-white font-machina">
-                Direct Communication
+                Direct Problem Solving
               </p>
               <p className="text-base text-zinc-400 mt-2 leading-relaxed">
-                No waiting days for form replies. Direct WhatsApp and async progress updates.
+                No waiting days for form replies. Direct WhatsApp collaboration across global timezones.
               </p>
             </div>
           </div>
