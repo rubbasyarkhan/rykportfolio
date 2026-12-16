@@ -29,7 +29,7 @@ export const insights: InsightArticle[] = [
     publishedAt: '2026-12-16',
     displayDate: 'December 16, 2026',
     readTime: '5 min read',
-    coverImage: '/assets/images/project-azizography-main.png',
+    coverImage: '/assets/images/project-pro-e-books-main.png',
     keywords: [
       'custom AI software development',
       'AI workflow automation',

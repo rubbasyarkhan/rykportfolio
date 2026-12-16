@@ -136,9 +136,9 @@ export default function HomeView() {
 
   // Filter 4 selected works for the homepage grid
   const selectedSlugs = [
+    'pro-e-books',
     'ktown-cypher',
     'carving-production-agency',
-    'coffee-shop-mobile-app',
     'azizography',
   ];
   const selectedProjects = selectedSlugs

@@ -2,8 +2,37 @@ import { Project } from "@/types";
 
 export const projects: Project[] = [
   {
-    slug: "ktown-cypher",
+    slug: "pro-e-books",
     id: "01",
+    title: "Pro E Books",
+    category: "Cloud Accounting SaaS Platform",
+    labels: ["Full-Stack SaaS", "FinTech", "Multi-Tenant Architecture"],
+    year: "2026",
+    client: "Pro E Books Cloud Accounting",
+    role: "Full-Stack Architecture and UI/UX Design",
+    liveUrl: "https://quickbook-ruby-eta.vercel.app/login",
+    heroImage: "/assets/images/project-pro-e-books-main.png",
+    thumbnail: "/assets/images/project-pro-e-books-main.png",
+    overview: "A multi-tenant cloud accounting and double-entry bookkeeping SaaS engineered with integer-cents financial precision, strict tenant isolation, verified RBAC, and multi-currency company workspaces.",
+    challenge: "Building an enterprise-grade accounting platform where floating-point rounding errors, cross-tenant data leaks, or unverified company onboarding are unacceptable, while keeping the interface as approachable and fast as a modern consumer app.",
+    solution: "Engineered a Next.js App Router and TypeScript financial platform featuring integer-cents ledger math, isolated multi-tenant workspaces, verified two-step 6-digit OTP owner registration, role-based access control, and multi-currency support (USD, EUR, GBP, CAD, AUD).",
+    technologies: ["Next.js", "TypeScript", "Tailwind CSS", "Double-Entry Ledger", "Multi-Tenant RBAC", "Email OTP Auth"],
+    gallery: [
+      "/assets/images/project-pro-e-books-main.png",
+      "/assets/images/project-pro-e-books-login.png",
+      "/assets/images/project-pro-e-books-signup.png",
+    ],
+    stats: [
+      { label: "Ledger Precision", value: "Integer Cents" },
+      { label: "Tenant Security", value: "Isolated RBAC" },
+      { label: "Currencies", value: "5 Global" }
+    ],
+    nextSlug: "ktown-cypher",
+    prevSlug: "interactive-3d-experience",
+  },
+  {
+    slug: "ktown-cypher",
+    id: "02",
     title: "K-Town Cypher",
     category: "WordPress & Community Platform",
     labels: ["Website", "Community Platform", "UI/UX Design"],
@@ -29,11 +58,11 @@ export const projects: Project[] = [
       { label: "Culture Impact", value: "#1 Hip-Hop" }
     ],
     nextSlug: "carving-production-agency",
-    prevSlug: "interactive-3d-experience",
+    prevSlug: "pro-e-books",
   },
   {
     slug: "carving-production-agency",
-    id: "02",
+    id: "03",
     title: "Carving Production",
     category: "Media Production Agency Website",
     labels: ["Website", "Agency Portfolio", "Front-End Engineering"],
@@ -61,7 +90,7 @@ export const projects: Project[] = [
   },
   {
     slug: "coffee-shop-mobile-app",
-    id: "03",
+    id: "04",
     title: "Brew & Co Mobile App",
     category: "Mobile UI/UX & React Native",
     labels: ["Mobile App", "iOS & Android", "UI/UX Design"],
@@ -90,7 +119,7 @@ export const projects: Project[] = [
   },
   {
     slug: "albert-einstein-biography",
-    id: "04",
+    id: "05",
     title: "Albert Einstein Biography",
     category: "Digital Editorial Experience",
     labels: ["Website", "Editorial Experience", "Motion & Interactive"],
@@ -117,7 +146,7 @@ export const projects: Project[] = [
   },
   {
     slug: "the-aesthetic-palette",
-    id: "05",
+    id: "06",
     title: "The Aesthetic Palette",
     category: "Brand Identity & E-Commerce",
     labels: ["E-Commerce", "Website", "Brand Identity"],
@@ -146,14 +175,14 @@ export const projects: Project[] = [
   },
   {
     slug: "azizography",
-    id: "06",
+    id: "07",
     title: "Azizography Studio",
     category: "Editorial & Tour Photography Platform",
     labels: ["Website", "Editorial Platform", "Full-Stack Development"],
     year: "2024",
     client: "Aziz (Tour & Concert Photographer)",
     role: "Full-Stack Engineering & Art Direction",
-    liveUrl: "hhttps://clicksbyazizography.netlify.app/",
+    liveUrl: "https://clicksbyazizography.netlify.app/",
     heroImage: "/assets/images/project-azizography-main.png",
     thumbnail: "/assets/images/project-azizography-main.png",
     overview: "A high-performance editorial, concert, and tour photography curator platform engineered with dynamic masonry curation, WebGL liquid carousels, and client-side WebP compression.",
@@ -175,7 +204,7 @@ export const projects: Project[] = [
   },
   {
     slug: "interactive-3d-experience",
-    id: "07",
+    id: "08",
     title: "Interactive 3D Web Experience",
     category: "WebGL & Creative Tech",
     labels: ["3D Interactive Web", "WebGL Experience", "Creative Tech"],
@@ -195,7 +224,7 @@ export const projects: Project[] = [
       { label: "Shader Complexity", value: "4 Pass" },
       { label: "Bundle Size", value: "145 KB" }
     ],
-    nextSlug: "ktown-cypher",
+    nextSlug: "pro-e-books",
     prevSlug: "azizography",
   },
 ];

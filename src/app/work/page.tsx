@@ -4,7 +4,7 @@ import WorkView from '@/components/views/WorkView';
 export const metadata: Metadata = {
   title: 'Selected Works & Case Studies',
   description:
-    'Explore 7 curated digital case studies across Web Development, UI/UX Design, and Interactive 3D by Rubbas Yar Khan.',
+    'Explore 8 curated digital case studies across Cloud SaaS, Web Development, UI/UX Design, and Interactive 3D by Rubbas Yar Khan.',
   alternates: {
     canonical: '/work',
   },
