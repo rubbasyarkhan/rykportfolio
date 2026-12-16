@@ -1,5 +1,6 @@
 import { MetadataRoute } from 'next';
 import { projects } from '@/data/projects';
+import { insights } from '@/data/insights';
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = 'https://rubbasyarkhan.netlify.app';
@@ -13,7 +14,19 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 1.0,
     },
     {
+      url: `${baseUrl}/services`,
+      lastModified,
+      changeFrequency: 'weekly',
+      priority: 0.95,
+    },
+    {
       url: `${baseUrl}/work`,
+      lastModified,
+      changeFrequency: 'weekly',
+      priority: 0.9,
+    },
+    {
+      url: `${baseUrl}/insights`,
       lastModified,
       changeFrequency: 'weekly',
       priority: 0.9,
@@ -39,5 +52,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.75,
   }));
 
-  return [...staticPages, ...projectPages];
+  const insightPages: MetadataRoute.Sitemap = insights.map((article) => ({
+    url: `${baseUrl}/insights/${article.slug}`,
+    lastModified: new Date(article.publishedAt),
+    changeFrequency: 'monthly',
+    priority: 0.8,
+  }));
+
+  return [...staticPages, ...projectPages, ...insightPages];
 }

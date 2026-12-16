@@ -16,11 +16,12 @@ export default function Navbar() {
       // 1. Check scroll position
       setIsScrolled(window.scrollY > 20);
 
-      // 2. Fixed light/dark pages
+      // 2. Fixed light/dark pages (services & insights root use dynamic data-color switching)
       if (
         pathname?.startsWith('/work') ||
         pathname?.startsWith('/about') ||
-        pathname?.startsWith('/projects')
+        pathname?.startsWith('/projects') ||
+        pathname?.startsWith('/insights/')
       ) {
         setIsLightTheme(true);
         return;
@@ -142,6 +143,38 @@ export default function Navbar() {
               </span>
               <span className="absolute left-0 top-0 translate-y-full text-[#F5B942] transition-transform duration-300 group-hover:translate-y-0">
                 Work
+              </span>
+            </div>
+          </TransitionLink>
+
+          {/* SERVICES */}
+          <TransitionLink href="/services" className="nav-cta group relative overflow-hidden">
+            <div className="masker h-[1.2rem] overflow-hidden uppercase tracking-[0.2em] text-sm font-medium">
+              <span
+                className={`block transition-all duration-300 group-hover:-translate-y-full ${
+                  isLightTheme && !isMenuOpen ? 'text-[#0B0D10]' : 'text-white'
+                }`}
+              >
+                Services
+              </span>
+              <span className="absolute left-0 top-0 translate-y-full text-[#F5B942] transition-transform duration-300 group-hover:translate-y-0">
+                Services
+              </span>
+            </div>
+          </TransitionLink>
+
+          {/* INSIGHTS */}
+          <TransitionLink href="/insights" className="nav-cta group relative overflow-hidden">
+            <div className="masker h-[1.2rem] overflow-hidden uppercase tracking-[0.2em] text-sm font-medium">
+              <span
+                className={`block transition-all duration-300 group-hover:-translate-y-full ${
+                  isLightTheme && !isMenuOpen ? 'text-[#0B0D10]' : 'text-white'
+                }`}
+              >
+                Insights
+              </span>
+              <span className="absolute left-0 top-0 translate-y-full text-[#F5B942] transition-transform duration-300 group-hover:translate-y-0">
+                Insights
               </span>
             </div>
           </TransitionLink>
