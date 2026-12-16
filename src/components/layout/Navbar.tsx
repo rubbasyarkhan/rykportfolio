@@ -16,13 +16,12 @@ export default function Navbar() {
       // 1. Check scroll position
       setIsScrolled(window.scrollY > 20);
 
-      // 2. Fixed light/dark pages
+      // 2. Fixed light/dark pages (services & insights root use dynamic data-color switching)
       if (
         pathname?.startsWith('/work') ||
         pathname?.startsWith('/about') ||
         pathname?.startsWith('/projects') ||
-        pathname?.startsWith('/services') ||
-        pathname?.startsWith('/insights')
+        pathname?.startsWith('/insights/')
       ) {
         setIsLightTheme(true);
         return;

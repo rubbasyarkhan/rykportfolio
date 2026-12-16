@@ -1,6 +1,5 @@
 import type { Metadata } from 'next';
-import { ArrowUpRight, Check } from 'lucide-react';
-import { TransitionLink } from '@/components/layout/PageTransition';
+import ServicesView, { type ServiceItem, type FaqItem } from '@/components/views/ServicesView';
 
 const siteUrl = 'https://rubbasyarkhan.netlify.app';
 
@@ -34,7 +33,7 @@ export const metadata: Metadata = {
   },
 };
 
-const SERVICES = [
+const SERVICES: ServiceItem[] = [
   {
     title: 'Next.js & React Web Engineering',
     summary:
@@ -45,6 +44,7 @@ const SERVICES = [
       'Technical SEO, structured data & sitemap automation',
       'CMS, Stripe, and REST / GraphQL API integrations',
     ],
+    metric: 'Typical timeline: 2–6 weeks',
   },
   {
     title: 'UI/UX Product Design & Design Systems',
@@ -56,6 +56,7 @@ const SERVICES = [
       'Responsive web & React Native mobile app interfaces',
       'Usability audits and checkout / onboarding optimization',
     ],
+    metric: 'Typical timeline: 1–4 weeks',
   },
   {
     title: 'Interactive Motion & GSAP Animations',
@@ -67,6 +68,7 @@ const SERVICES = [
       'Lightweight WebGL / Three.js hero showcases',
       'Reduced-motion accessibility & 60fps GPU profiling',
     ],
+    metric: 'Locked to 60fps GPU transforms',
   },
   {
     title: 'Custom WordPress & Brand Platforms',
@@ -78,10 +80,11 @@ const SERVICES = [
       'On-page SEO architecture & schema markup',
       'Security hardening, caching & deployment setup',
     ],
+    metric: '95+ PageSpeed architecture',
   },
 ];
 
-const FAQS = [
+const FAQS: FaqItem[] = [
   {
     question: 'Do you work with clients outside Pakistan?',
     answer:
@@ -170,112 +173,7 @@ export default function ServicesPage() {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdFaq) }}
       />
-
-      <div className="w-full bg-[#F1EFEB] text-[#0B0D10] font-sans">
-        {/* Hero */}
-        <section
-          data-color="white"
-          className="max-w-7xl mx-auto px-5 sm:px-8 md:px-[5%] pt-32 sm:pt-40 pb-16 sm:pb-24"
-        >
-          <div className="max-w-4xl">
-            <h1 className="text-[clamp(2.8rem,7.5vw,6rem)] font-black tracking-tighter leading-[0.9] uppercase text-[#0B0D10] mb-6">
-              Complete Digital Product Solutions
-            </h1>
-            <p className="text-lg sm:text-xl md:text-2xl text-[#5E636E] leading-relaxed max-w-3xl">
-              I don&apos;t only make software — I design and engineer the complete solution to your
-              problem. Based in Karachi, Pakistan and partnering with founders, studios, and teams
-              worldwide.
-            </p>
-
-            <div className="mt-10 flex flex-wrap gap-4">
-              <a
-                href="https://wa.me/923710290861?text=Hi%20Rubbas%2C%20I%27d%20like%20to%20discuss%20a%20project."
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex items-center gap-2.5 bg-[#0B0D10] text-white px-7 py-4 rounded-full text-sm font-bold uppercase tracking-wider hover:bg-[#F5B942] hover:text-[#0B0D10] transition-colors duration-300"
-              >
-                <span>Start on WhatsApp</span>
-                <ArrowUpRight className="w-4 h-4" />
-              </a>
-              <TransitionLink
-                href="/work"
-                className="inline-flex items-center gap-2.5 border border-[#0B0D10]/25 text-[#0B0D10] px-7 py-4 rounded-full text-sm font-bold uppercase tracking-wider hover:border-[#0B0D10] transition-colors duration-300"
-              >
-                <span>View Case Studies</span>
-                <ArrowUpRight className="w-4 h-4" />
-              </TransitionLink>
-            </div>
-          </div>
-        </section>
-
-        {/* Services Grid */}
-        <section
-          data-color="white"
-          className="max-w-7xl mx-auto px-5 sm:px-8 md:px-[5%] pb-20 sm:pb-28 border-t border-black/10 pt-16 sm:pt-20"
-        >
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-6 sm:gap-8">
-            {SERVICES.map((service) => (
-              <article
-                key={service.title}
-                className="bg-white/80 rounded-2xl border border-black/10 p-7 sm:p-10 flex flex-col justify-between gap-8 hover:border-[#F5B942] transition-colors duration-300"
-              >
-                <div>
-                  <h2 className="text-2xl sm:text-3xl font-black tracking-tight text-[#0B0D10] mb-4">
-                    {service.title}
-                  </h2>
-                  <p className="text-base text-[#5E636E] leading-relaxed mb-6">
-                    {service.summary}
-                  </p>
-                  <ul className="space-y-3">
-                    {service.deliverables.map((item) => (
-                      <li
-                        key={item}
-                        className="flex items-start gap-3 text-sm sm:text-base text-[#0B0D10]/85"
-                      >
-                        <Check className="w-4 h-4 text-[#D99A1E] mt-1 flex-shrink-0" />
-                        <span>{item}</span>
-                      </li>
-                    ))}
-                  </ul>
-                </div>
-
-                <div className="pt-6 border-t border-black/10">
-                  <TransitionLink
-                    href="/contact"
-                    className="inline-flex items-center gap-2 text-sm font-bold uppercase tracking-wider text-[#0B0D10] hover:text-[#D99A1E] transition-colors"
-                  >
-                    <span>Discuss this service</span>
-                    <ArrowUpRight className="w-4 h-4" />
-                  </TransitionLink>
-                </div>
-              </article>
-            ))}
-          </div>
-        </section>
-
-        {/* FAQ Section */}
-        <section
-          data-color="white"
-          className="w-full bg-white/50 border-t border-black/10 py-20 sm:py-28 px-5 sm:px-8 md:px-[5%]"
-        >
-          <div className="max-w-4xl mx-auto">
-            <h2 className="text-3xl sm:text-4xl md:text-5xl font-black tracking-tight uppercase text-[#0B0D10] mb-12">
-              Frequently Asked Questions
-            </h2>
-
-            <div className="divide-y divide-black/10 border-t border-b border-black/10">
-              {FAQS.map((faq) => (
-                <div key={faq.question} className="py-7 sm:py-8">
-                  <h3 className="text-lg sm:text-xl font-bold text-[#0B0D10] mb-3">
-                    {faq.question}
-                  </h3>
-                  <p className="text-base text-[#5E636E] leading-relaxed">{faq.answer}</p>
-                </div>
-              ))}
-            </div>
-          </div>
-        </section>
-      </div>
+      <ServicesView services={SERVICES} faqs={FAQS} />
     </>
   );
 }
