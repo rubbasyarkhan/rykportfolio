@@ -215,7 +215,7 @@ export default function ServicesView({ services, faqs }: ServicesViewProps) {
       {/* ---------------------------------------------------- */}
       <section
         data-color="white"
-        className="max-w-7xl mx-auto px-5 sm:px-8 md:px-[5%] py-20 sm:py-28"
+        className="max-w-7xl mx-auto px-5 sm:px-8 md:px-[5%] py-20 sm:py-28 !text-[#0B0D10]"
       >
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-14 pb-8 border-b border-black/10">
           <h2 className="text-[clamp(2.2rem,5.5vw,4.5rem)] font-black tracking-tighter uppercase leading-[0.92] text-[#0B0D10] font-machina">
@@ -297,7 +297,7 @@ export default function ServicesView({ services, faqs }: ServicesViewProps) {
       {/* ---------------------------------------------------- */}
       <section
         data-color="white"
-        className="w-full bg-white/60 border-t border-black/10 py-20 sm:py-28 px-5 sm:px-8 md:px-[5%]"
+        className="w-full bg-white/60 border-t border-black/10 py-20 sm:py-28 px-5 sm:px-8 md:px-[5%] !text-[#0B0D10]"
       >
         <div className="max-w-4xl mx-auto">
           <h2 className="text-3xl sm:text-4xl md:text-5xl font-black tracking-tight uppercase text-[#0B0D10] mb-12 font-machina">

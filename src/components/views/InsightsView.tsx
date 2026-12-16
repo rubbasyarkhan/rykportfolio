@@ -164,7 +164,7 @@ export default function InsightsView({ articles }: InsightsViewProps) {
       {/* ---------------------------------------------------- */}
       <section
         data-color="white"
-        className="max-w-7xl mx-auto px-5 sm:px-8 md:px-[5%] py-20 sm:py-28"
+        className="max-w-7xl mx-auto px-5 sm:px-8 md:px-[5%] py-20 sm:py-28 !text-[#0B0D10]"
       >
         <div className="flex flex-col md:flex-row md:items-center justify-between gap-6 mb-12 pb-8 border-b border-black/10">
           <h2 className="text-3xl sm:text-4xl font-black tracking-tight uppercase text-[#0B0D10] font-machina">
