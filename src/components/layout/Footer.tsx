@@ -184,7 +184,7 @@ export default function Footer() {
             {[
               { label: 'Selected Work', href: '/work' },
               { label: 'Services', href: '/services' },
-              { label: 'Insights & Blog', href: '/insights' },
+              { label: 'Insights', href: '/insights' },
               { label: 'About Me', href: '/about' },
               { label: 'Contact', href: '/contact' },
             ].map((item) => (

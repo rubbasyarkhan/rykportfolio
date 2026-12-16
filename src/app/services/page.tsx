@@ -4,81 +4,85 @@ import ServicesView, { type ServiceItem, type FaqItem } from '@/components/views
 const siteUrl = 'https://rubbasyarkhan.netlify.app';
 
 export const metadata: Metadata = {
-  title: 'Web Development, Next.js & UI/UX Design Services',
+  title: 'Web Development, Next.js and Product Design Services',
   description:
-    'Hire Rubbas Yar Khan for custom Next.js web development, interactive GSAP animations, UI/UX product design, and React Native apps. Based in Karachi, Pakistan — partnering with startups and brands worldwide.',
+    'Hire Rubbas Yar Khan for custom Next.js web development, interactive GSAP animations, product design, and React Native apps. Based in Karachi, Pakistan and partnering with startups worldwide.',
   alternates: {
     canonical: '/services',
   },
   openGraph: {
-    title: 'Web Development, Next.js & UI/UX Design Services | Rubbas Yar Khan',
+    title: 'Web Development, Next.js and Product Design Services | Rubbas Yar Khan',
     description:
-      'Complete digital product solutions: Next.js web engineering, UI/UX design systems, 60fps GSAP animations, and mobile interfaces for global and Pakistan clients.',
+      'Complete digital product solutions: Next.js web engineering, design systems, 60fps GSAP animations, and mobile interfaces for global and Pakistan clients.',
     url: `${siteUrl}/services`,
     images: [
       {
         url: '/assets/images/og-card.png',
         width: 1200,
         height: 630,
-        alt: 'Web Development & UI/UX Design Services by Rubbas Yar Khan',
+        alt: 'Web Development and Product Design Services by Rubbas Yar Khan',
       },
     ],
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Web Development, Next.js & UI/UX Design Services | Rubbas Yar Khan',
+    title: 'Web Development, Next.js and Product Design Services | Rubbas Yar Khan',
     description:
-      'Custom Next.js engineering, UI/UX design systems, and high-converting interactive websites.',
+      'Custom Next.js engineering, design systems, and high-converting interactive websites.',
     images: ['/assets/images/og-card.png'],
   },
 };
 
 const SERVICES: ServiceItem[] = [
   {
-    title: 'Next.js & React Web Engineering',
+    number: '01',
+    title: 'Next.js and React Web Engineering',
     summary:
-      'Production-grade web applications and marketing platforms built with Next.js App Router, TypeScript, and Tailwind CSS — engineered for Core Web Vitals, instant page transitions, and technical SEO.',
+      'Production-grade web applications and marketing platforms built with Next.js App Router, TypeScript, and Tailwind CSS. Engineered for Core Web Vitals, instant transitions, and strong search visibility.',
     deliverables: [
-      'Server-rendered Next.js & TypeScript architecture',
-      'Core Web Vitals optimization (LCP, INP, CLS)',
-      'Technical SEO, structured data & sitemap automation',
-      'CMS, Stripe, and REST / GraphQL API integrations',
+      'Server-rendered Next.js and TypeScript architecture',
+      'Core Web Vitals optimization for mobile and desktop',
+      'Technical SEO, structured data, and sitemap automation',
+      'CMS, Stripe, and custom backend API integrations',
     ],
-    metric: 'Typical timeline: 2–6 weeks',
+    metric: 'Typical timeline: 2 to 6 weeks',
   },
   {
-    title: 'UI/UX Product Design & Design Systems',
+    number: '02',
+    title: 'Product Design and Design Systems',
     summary:
-      'Conversion-focused interface design from wireframes to interactive Figma prototypes. Built to remove user friction and give your engineering team a clean, reusable component library.',
+      'Conversion-focused interface design from wireframes to interactive Figma prototypes. Built to remove user friction and give your team a clean, reusable component library.',
     deliverables: [
-      'User flow mapping & high-fidelity Figma prototypes',
-      'Tokenized design systems (color, type, spacing, states)',
-      'Responsive web & React Native mobile app interfaces',
-      'Usability audits and checkout / onboarding optimization',
+      'User flow mapping and interactive Figma prototypes',
+      'Tokenized design systems for color, type, and spacing',
+      'Responsive web and React Native mobile app interfaces',
+      'Usability audits and checkout flow optimization',
     ],
-    metric: 'Typical timeline: 1–4 weeks',
+    metric: 'Typical timeline: 1 to 4 weeks',
   },
   {
-    title: 'Interactive Motion & GSAP Animations',
+    number: '03',
+    title: 'Interactive Motion and GSAP Animations',
     summary:
-      'Tactile 60fps web motion powered by GSAP ScrollTrigger, Lenis smooth scroll, and custom shaders that make your brand feel unmistakable without sacrificing mobile performance.',
+      'Tactile 60fps web motion powered by GSAP ScrollTrigger, Lenis smooth scroll, and custom shaders that make your brand feel unmistakable without sacrificing mobile speed.',
     deliverables: [
-      'Scroll-choreographed storytelling & clip-path reveals',
-      'Magnetic micro-interactions & custom cursor physics',
-      'Lightweight WebGL / Three.js hero showcases',
-      'Reduced-motion accessibility & 60fps GPU profiling',
+      'Scroll-choreographed storytelling and reveal transitions',
+      'Magnetic interactions and custom cursor physics',
+      'Lightweight WebGL and Three.js hero showcases',
+      'Reduced-motion accessibility and 60fps GPU profiling',
     ],
     metric: 'Locked to 60fps GPU transforms',
   },
   {
-    title: 'Custom WordPress & Brand Platforms',
+    number: '04',
+    title: 'Custom WordPress and Brand Platforms',
     summary:
-      'Fast, bespoke WordPress platforms and creative agency portfolios tailored for media studios, community hubs, and growing businesses that need effortless content publishing.',
+      'Fast, bespoke WordPress platforms and creative agency portfolios tailored for media studios, community hubs, and growing businesses that need effortless publishing.',
     deliverables: [
       'Custom-coded themes without bloated page builders',
-      'High-resolution media & photography gallery pipelines',
-      'On-page SEO architecture & schema markup',
-      'Security hardening, caching & deployment setup',
+      'High-resolution media and photography gallery pipelines',
+      'On-page SEO architecture and rich schema markup',
+      'Security hardening, caching, and deployment setup',
     ],
     metric: '95+ PageSpeed architecture',
   },
@@ -88,17 +92,17 @@ const FAQS: FaqItem[] = [
   {
     question: 'Do you work with clients outside Pakistan?',
     answer:
-      'Yes. I am based in Karachi, Pakistan and collaborate remotely with startups, founders, and creative agencies across the US, UK, Europe, the UAE, and worldwide with async updates and overlapping call hours.',
+      'Yes. I am based in Karachi, Pakistan and collaborate remotely with startups, founders, and creative agencies across the US, UK, Europe, the UAE, and worldwide with clear async updates and overlapping call hours.',
   },
   {
     question: 'What is your typical timeline for a custom website or web app?',
     answer:
-      'A bespoke marketing site or portfolio platform typically takes 2 to 4 weeks from design to deployment. Full-stack Next.js web applications or multi-screen mobile UI/UX systems usually range from 4 to 8 weeks depending on scope.',
+      'A bespoke marketing site or portfolio platform typically takes 2 to 4 weeks from design to deployment. Full-stack Next.js web applications or multi-screen mobile product systems usually range from 4 to 8 weeks depending on scope.',
   },
   {
-    question: 'Can you handle both UI/UX design and full-stack development?',
+    question: 'Can you handle both product design and full-stack development?',
     answer:
-      'Yes — that is the core advantage of working together. Instead of handoff friction between a separate designer and developer, I design the complete solution in Figma and engineer the production code myself.',
+      'Yes. That is the core advantage of working together. Instead of handoff friction between a separate designer and developer, I design the complete solution in Figma and engineer the production code myself.',
   },
   {
     question: 'How do you make sure my website ranks on Google?',
@@ -108,7 +112,7 @@ const FAQS: FaqItem[] = [
   {
     question: 'How can we start a project right now?',
     answer:
-      'Skip contact forms and 2–3 business day waits. Reach out directly on WhatsApp at (+92) 371-029-0861 or email rubbasyarkhan007@gmail.com with a short note about what you are building.',
+      'Skip contact forms and multi-day waits. Reach out directly on WhatsApp at (+92) 371-029-0861 or email rubbasyarkhan007@gmail.com with a short note about what you are building.',
   },
 ];
 
@@ -125,7 +129,7 @@ export default function ServicesPage() {
   const jsonLdOfferCatalog = {
     '@context': 'https://schema.org',
     '@type': 'Service',
-    name: 'Creative Web Development & UI/UX Design Services',
+    name: 'Creative Web Development and Product Design Services',
     provider: {
       '@type': 'Person',
       name: 'Rubbas Yar Khan',
