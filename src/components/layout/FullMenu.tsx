@@ -21,8 +21,6 @@ interface FullMenuProps {
 const MENU_LINKS = [
   { label: 'HOME', href: '/' },
   { label: 'WORK', href: '/work' },
-  { label: 'SERVICES', href: '/services' },
-  { label: 'INSIGHTS', href: '/insights' },
   { label: 'ABOUT ME', href: '/about' },
   { label: 'CONTACT', href: '/contact' },
 ];

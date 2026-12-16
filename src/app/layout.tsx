@@ -168,7 +168,7 @@ export default function RootLayout({
     '@context': 'https://schema.org',
     '@type': 'ProfessionalService',
     name: 'Rubbas Yar Khan — Creative Web Development & UI/UX Design',
-    url: `${siteUrl}/services`,
+    url: siteUrl,
     image: `${siteUrl}/assets/images/og-card.png`,
     telephone: '+92-371-029-0861',
     email: 'rubbasyarkhan007@gmail.com',

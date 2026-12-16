@@ -183,8 +183,6 @@ export default function Footer() {
           <ul className="space-y-3">
             {[
               { label: 'Selected Work', href: '/work' },
-              { label: 'Services', href: '/services' },
-              { label: 'Insights & Blog', href: '/insights' },
               { label: 'About Me', href: '/about' },
               { label: 'Contact', href: '/contact' },
             ].map((item) => (
